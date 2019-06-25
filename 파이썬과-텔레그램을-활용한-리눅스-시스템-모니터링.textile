@@ -2,6 +2,8 @@ CentOS6에서 python3, pip3 설치
 
 # Repo 주소 등록 및 설치
 yum install -y https://centos6.iuscommunity.org/ius-release.rpm
+---> 위 작업 시 에러가 발생할 경우 wget https://centos6.iuscommunity.org/ius-release.rpm 직접 다운로드 한다.
+---> rpm -ivh ius-release.rpm
 yum install -y python36u python36u-libs python36u-devel python36u-pip
 curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 
